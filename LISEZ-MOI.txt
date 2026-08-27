@@ -1,0 +1,45 @@
+FOB CHINA CALCULATOR — Installation sur Android
+=================================================
+
+Cette application est une PWA (Progressive Web App). Elle s'installe
+sur ton téléphone comme une vraie application (icône sur l'écran
+d'accueil, plein écran, fonctionne hors ligne), sans passer par le
+Play Store.
+
+OPTION A — La plus simple : héberger les 3 fichiers en ligne
+--------------------------------------------------------------
+1. Dépose le contenu de ce dossier (index.html, manifest.json, sw.js,
+   icons/) sur un hébergement gratuit : GitHub Pages, Netlify Drop
+   (netlify.com/drop) ou Vercel.
+2. Ouvre le lien obtenu avec Chrome sur ton Android.
+3. Un bouton "📲 Installer l'application" apparaît en bas de la page
+   (ou menu ⋮ > "Ajouter à l'écran d'accueil" / "Installer
+   l'application").
+4. Une icône FOB China apparaît sur ton écran d'accueil, comme une
+   app native.
+
+OPTION B — En local, sans rien héberger
+------------------------------------------
+Les navigateurs bloquent les service workers en ouvrant un fichier
+directement (file://), donc pour avoir le mode hors-ligne complet il
+faut un petit serveur local :
+1. Copie le dossier sur ton téléphone (ou reste sur PC pour tester).
+2. Sur Android, avec l'app Termux : installe Python puis lance
+   "python -m http.server 8080" dans ce dossier.
+3. Ouvre http://localhost:8080 dans Chrome, puis installe comme dans
+   l'option A.
+
+Si tu veux uniquement un raccourci simple (sans mode hors-ligne),
+tu peux aussi juste ouvrir index.html avec Chrome et faire
+Menu ⋮ > Ajouter à l'écran d'accueil.
+
+OPTION C — Un vrai fichier .apk installable
+------------------------------------------------
+Ce que je t'ai préparé fonctionne comme une app sans être un fichier
+.apk classique. Si tu veux un .apk distribuable (à installer
+directement sans passer par un lien/navigateur, ou à publier sur le
+Play Store), il faut compiler le projet avec Android Studio (via
+Capacitor ou WebView natif) sur un PC — un outil que je n'ai pas ici.
+Dis-le-moi et je te prépare le projet Capacitor complet (fichiers de
+config + code) à ouvrir directement dans Android Studio pour générer
+le .apk en quelques clics.
